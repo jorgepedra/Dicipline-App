@@ -1,0 +1,8 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Ferramentas locais e artefatos temporários
+.freebuff/
+preview_tmp/
+*.log
